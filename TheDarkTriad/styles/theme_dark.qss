@@ -1,0 +1,54 @@
+QMainWindow {
+  background-color: #000000;
+  color: #ffffff;
+  font-family: 'Montserrat', 'Segoe UI', sans-serif;
+}
+
+QWidget#overlay {
+  background: transparent;
+}
+
+QPushButton {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 14px;
+  background-color: rgba(255, 255, 255, 0.05);
+  padding: 10px 32px;
+  letter-spacing: 0.22em;
+  color: #f8f8f8;
+  font-size: 14px;
+  text-transform: uppercase;
+  transition: all 120ms ease;
+}
+
+QPushButton:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #f6c84c;
+}
+
+QPushButton:pressed {
+  background-color: rgba(246, 200, 76, 0.2);
+}
+
+QLabel#titleLabel {
+  font-size: 56px;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: qlineargradient(x1:0, x2:1, stop:0 #f6c84c, stop:0.6 #d7a13d, stop:1 #9e6b10);
+}
+
+QLabel#subtitleLabel {
+  font-size: 16px;
+  letter-spacing: 0.25em;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+QLabel#logoLabel {
+  color: rgba(246, 200, 76, 0.85);
+  font-size: 14px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+QLabel#scanlines {
+  background-color: transparent;
+}
