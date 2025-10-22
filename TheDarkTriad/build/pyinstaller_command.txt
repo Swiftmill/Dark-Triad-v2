@@ -1,0 +1,7 @@
+pyinstaller --noconsole --onefile \
+  --name "TheDarkTriad" \
+  --add-data "media/*;media/" \
+  --add-data "styles/*;styles/" \
+  --add-data "glyphs.json;." \
+  --add-data "config.json;." \
+  main.py

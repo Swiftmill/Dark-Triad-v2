@@ -1,0 +1,15 @@
+{
+  "glyph_rate_ms": 70,
+  "reveal_rate_ms": 15,
+  "backgrounds": [
+    "media/hero1.mp4",
+    "media/hero2.mp4",
+    "media/hero3.png"
+  ],
+  "current_bg": 0,
+  "logo_path": "media/logo-triangle.png",
+  "scanline_alpha": 0.08,
+  "grain_alpha": 0.06,
+  "glitch_interval_ms": 2200,
+  "glitch_duration_ms": 180
+}

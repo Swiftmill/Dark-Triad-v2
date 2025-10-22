@@ -1,0 +1,3 @@
+Remplacez ce fichier par votre deuxième vidéo de fond.
+Renommez votre fichier vidéo en "hero2.mp4" et supprimez ce fichier texte.
+Formats recommandés : MP4, MOV, AVI, MKV ou WEBM.

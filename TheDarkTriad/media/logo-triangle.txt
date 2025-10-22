@@ -1,0 +1,3 @@
+Remplacez ce fichier par votre logo triangulaire (PNG transparent recommandé).
+Nom attendu : logo-triangle.png
+Résolution suggérée : 512x512, fond transparent.
